@@ -15,3 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 [![Boot.dev Build an AI Agent in Python certificate](https://api.boot.dev/v1/static/certificate/0836c9b8-6e17-46c3-8165-48fa125681cd)](https://www.boot.dev/certificates/0836c9b8-6e17-46c3-8165-48fa125681cd)
+
+[![Boot.dev Learn HTTP Clients in Python certificate](https://api.boot.dev/v1/static/certificate/2c4dd947-8b40-4ae7-ae48-1e6dcf61d37b)](https://www.boot.dev/certificates/2c4dd947-8b40-4ae7-ae48-1e6dcf61d37b)
